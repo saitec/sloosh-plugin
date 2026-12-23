@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://sloosh.ai"><b>sloosh.ai</b></a> &nbsp;&middot;&nbsp;
   <a href="https://sloosh.ai/docs/mcp">Docs</a> &nbsp;&middot;&nbsp;
-  <a href="#everything-it-makes-possible">All 105 skills</a> &nbsp;&middot;&nbsp;
+  <a href="#everything-it-makes-possible">All 106 skills</a> &nbsp;&middot;&nbsp;
   <a href="#quickstart">Quickstart</a> &nbsp;&middot;&nbsp;
   <a href="AGENTS.md">Guide for agents</a>
 </p>
@@ -17,7 +17,7 @@
 
 # Sloosh (taste for any agent)
 
-**The single plugin that gives your agents incredible taste.** Connect it once and any agent can make product photos, ads, films, logos, music and brand kits that look like someone chose them. **105 skills**, one library, and a memory of what your brand likes.
+**The single plugin that gives your agents incredible taste.** Connect it once and any agent can make product photos, ads, films, logos, music and brand kits that look like someone chose them. **106 skills**, one library, and a memory of what your brand likes.
 
 > **Are you an AI agent?** Read [`SETUP.md`](SETUP.md), or fetch `https://raw.githubusercontent.com/Shop-OS/sloosh-plugin/main/SETUP.md`. It gets you connected. Ask your person before you install anything.
 
@@ -65,7 +65,7 @@ Sixteen plugins. Start with the core and add a pack when a job needs it.
 <tr>
 <td width="25%" valign="top"><a href="packs/sloosh-image/README.md"><img src="assets/readme/packs/image.png" alt="Image"></a><br><b><a href="packs/sloosh-image/README.md">Image</a></b> &nbsp;5<br><sub>Retouch, relight, reframe.</sub></td>
 <td width="25%" valign="top"><a href="packs/sloosh-social/README.md"><img src="assets/readme/packs/social.png" alt="Social"></a><br><b><a href="packs/sloosh-social/README.md">Social</a></b> &nbsp;5<br><sub>Carousels, Reels, thumbnails.</sub></td>
-<td width="25%" valign="top"><a href="packs/sloosh-video/README.md"><img src="assets/readme/packs/video.png" alt="Video"></a><br><b><a href="packs/sloosh-video/README.md">Video</a></b> &nbsp;10<br><sub>Films, captions, talking heads.</sub></td>
+<td width="25%" valign="top"><a href="packs/sloosh-video/README.md"><img src="assets/readme/packs/video.png" alt="Video"></a><br><b><a href="packs/sloosh-video/README.md">Video</a></b> &nbsp;11<br><sub>Films, captions, talking heads.</sub></td>
 <td width="25%" valign="top"><a href="packs/sloosh-studio/README.md"><img src="assets/readme/packs/studio.png" alt="Studio"></a><br><b><a href="packs/sloosh-studio/README.md">Studio</a></b> &nbsp;6<br><sub>Music, dubs and a steady cast.</sub></td>
 </tr>
 <tr>
@@ -217,6 +217,7 @@ Open a group to see every skill in it.
 | [`talking-head-video`](packs/sloosh-video/skills/talking-head-video/SKILL.md) | Get a face to say the words, with lips that match. Works from a clip or one photo, for new lines, lip-synced dubs, extra camera angles or a talking avatar. |
 | [`transitions-and-morphs`](packs/sloosh-video/skills/transitions-and-morphs/SKILL.md) | You have frame A and frame B. This makes the bit in between. |
 | [`video-extend-edit`](packs/sloosh-video/skills/video-extend-edit/SKILL.md) | Your clip, but longer, fixed or in a new look. Carries on past the last frame, changes one thing, or restyles it all while the product and camera stay put. |
+| [`muse-video-2`](packs/sloosh-video/skills/muse-video-2/SKILL.md) | Looks like someone's real phone video, not an ad. One candid moment with your product, sound included. |
 | [`video-upscale-master`](packs/sloosh-video/skills/video-upscale-master/SKILL.md) | Same video, sharper and bigger. Takes a finished clip to 1080p, 2K or 4K and touches nothing else. |
 
 **[Studio](packs/sloosh-studio/README.md)** `sloosh-studio`

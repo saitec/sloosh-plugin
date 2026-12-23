@@ -1,6 +1,6 @@
 ---
 name: ugc-storyboard
-description: Plan the creator-style video shot by shot, then make it. You approve the storyboard first and the shots after. Use for a UGC ad, or a handheld product video you want to steer. Have a creator photo and want it done in one run? That's ugc-video-ad. Something more cinematic? That's cinematic-product-film.
+description: Plan the creator-style video shot by shot, then make it. You approve the storyboard first and the shots after. Use for a UGC ad, or a handheld product video you want to steer. Have a creator photo and want it done in one run? That's ugc-video-ad. One candid clip that has to pass for a real phone video? That's muse-video-2. Something more cinematic? That's cinematic-product-film.
 ---
 
 # UGC storyboard

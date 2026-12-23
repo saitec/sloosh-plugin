@@ -73,6 +73,7 @@ Install a pack in Claude Code with /plugin install and the pack name, such as /p
 | `talking-head-video` | A real person on camera saying a script, a dub or a speaking clip from a photo | Paid |
 | `captions-subtitles` | Word-timed captions burned into a video with speech | Paid |
 | `video-extend-edit` | A clip the user has, extended, fixed in one place or restyled | Paid |
+| `muse-video-2` | One candid clip that looks like a real phone video, with an ordinary person, the user's product and live sound | Paid |
 | `motion-replicate` | The movement of a reference video given to the user's own subject | Paid |
 | `microdrama` | Preview: a short drama series in episodes with a recurring cast, from an idea or a script, where the connection has the microdrama tools | Paid |
 | `soundtrack-and-voice` | A music bed, an original soundtrack or a voiceover added to a clip the user has | Paid |
